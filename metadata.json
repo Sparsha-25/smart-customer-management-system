@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Smart Customer Management System",
+  "description": "A comprehensive customer management platform featuring multi-user roles, AI-powered insights, smart search, automated feedback sentiment analysis, dynamic recommendations, structured PDF exports, notifications, and an automated support assistant.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
